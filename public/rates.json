@@ -1,27 +1,27 @@
 {
   "version": 3,
-  "fetchedAt": 1797218200004,
-  "fetchedAtIso": "2026-12-14T03:16:40.004Z",
-  "sourceAsOf": 1796860800000,
-  "sourceAsOfIso": "2026-12-10T00:00:00.000Z",
+  "fetchedAt": 1797529175528,
+  "fetchedAtIso": "2026-12-17T17:39:35.528Z",
+  "sourceAsOf": 1797465600000,
+  "sourceAsOfIso": "2026-12-17T00:00:00.000Z",
   "source": "FRED",
   "data": {
     "MORTGAGE30US": {
-      "date": "2026-12-10",
-      "rate": 7.23,
+      "date": "2026-12-17",
+      "rate": 7.15,
       "sourceSeriesId": "MORTGAGE30US",
       "label": "Freddie Mac 30Y fixed (PMMS via FRED)",
       "bucket": "30Y fixed",
-      "staleDays": 4,
+      "staleDays": 0,
       "isStale": false
     },
     "MORTGAGE15US": {
-      "date": "2026-12-10",
-      "rate": 6.51,
+      "date": "2026-12-17",
+      "rate": 6.55,
       "sourceSeriesId": "MORTGAGE15US",
       "label": "Freddie Mac 15Y fixed (PMMS via FRED)",
       "bucket": "15Y fixed",
-      "staleDays": 4,
+      "staleDays": 0,
       "isStale": false
     },
     "MORTGAGE5US": {
@@ -30,7 +30,7 @@
       "sourceSeriesId": "MORTGAGE5US",
       "label": "Freddie Mac 5/1 ARM (PMMS via FRED)",
       "bucket": "5/1 ARM",
-      "staleDays": 1495,
+      "staleDays": 1498,
       "isStale": true
     }
   },
@@ -41,40 +41,40 @@
           "id": "MORTGAGE15US",
           "label": "Freddie Mac 15Y fixed (PMMS via FRED)",
           "bucket": "15Y fixed",
-          "rate": 6.51,
-          "date": "2026-12-10",
+          "rate": 6.55,
+          "date": "2026-12-17",
           "isStale": false,
-          "staleDays": 4
+          "staleDays": 0
         },
         {
           "id": "MORTGAGE30US",
           "label": "Freddie Mac 30Y fixed (PMMS via FRED)",
           "bucket": "30Y fixed",
-          "rate": 7.23,
-          "date": "2026-12-10",
+          "rate": 7.15,
+          "date": "2026-12-17",
           "isStale": false,
-          "staleDays": 4
+          "staleDays": 0
         }
       ],
       "lowest": {
         "id": "MORTGAGE15US",
         "label": "Freddie Mac 15Y fixed (PMMS via FRED)",
         "bucket": "15Y fixed",
-        "rate": 6.51,
-        "date": "2026-12-10",
+        "rate": 6.55,
+        "date": "2026-12-17",
         "isStale": false,
-        "staleDays": 4
+        "staleDays": 0
       },
       "highest": {
         "id": "MORTGAGE30US",
         "label": "Freddie Mac 30Y fixed (PMMS via FRED)",
         "bucket": "30Y fixed",
-        "rate": 7.23,
-        "date": "2026-12-10",
+        "rate": 7.15,
+        "date": "2026-12-17",
         "isStale": false,
-        "staleDays": 4
+        "staleDays": 0
       },
-      "spreadBps": 72
+      "spreadBps": 60
     }
   }
 }
